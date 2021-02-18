@@ -28,7 +28,7 @@
       details TEXT
 ```
 так же строка описана интерфейсом:
-```javascript
+```typescript
 export interface IEvent {
   utime: number;// время в мс для быстрого поиска по числам, а не по тексту
   date: string; // время в человекочитаемом формате Feb 15 2021 23:55:03 GMT+0700
