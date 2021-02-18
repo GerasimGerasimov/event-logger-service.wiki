@@ -16,7 +16,7 @@
 * TOUGLE - (TODO) сочетает в себе функционал FRONT и REAR, будет генерировать события по фронту и спаду сигнала
 
 ## Структура строки БД
-`     
+```     
       id INTEGER PRIMARY KEY AUTOINCREMENT,
       utime INTEGER,
       date TEXT,
@@ -24,4 +24,4 @@
       trig TEXT,
       tag TEXT,
       details TEXT
-`
+```
